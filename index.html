@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stefan Thiele – Raum & Fassade</title>
+
+  <style>
+    :root {
+      --hell: #cfdfe0;
+      --mittel: #8fb8bb;
+      --dunkel: #4f8f93;
+      --akzent: #006b6e;
+      --text: #222;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--mittel), var(--akzent));
+      color: white;
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header img {
+      max-width: 220px;
+      margin-bottom: 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      margin-top: 0.4rem;
+      font-size: 1.1rem;
+      opacity: 0.95;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: var(--akzent);
+      margin-bottom: 1rem;
+    }
+
+    .leistungen {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .karte {
+      background: var(--hell);
+      padding: 1.5rem;
+      border-radius: 12px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .kontakt {
+      background: var(--mittel);
+      color: #003;
+      border-radius: 12px;
+      padding: 2rem;
+    }
+
+    footer {
+      background: #f3f3f3;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    a {
+      color: var(--akzent);
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <!-- LOGO -->
+  <img src="logo.png" alt="Stefan Thiele Raum & Fassade Logo">
+
+  <h1>Stefan Thiele</h1>
+  <p>Raum & Fassade – Malerbetrieb</p>
+</header>
+
+<section>
+  <h2>Willkommen</h2>
+  <p>
+   Ich bin Stefan Thiele, selbstständiger Malerbetrieb aus Hessisch Oldendorf. Saubere Arbeit, ehrliche Beratung und ein Ergebnis, das sich sehen lassen kann – egal ob drinnen oder draußen.
+  </p>
+</section>
+
+<section>
+  <h2>Leistungen</h2>
+  <div class="leistungen">
+    <div class="karte">Innenanstriche & Renovierung</div>
+    <div class="karte">Fassadenanstriche</div>
+    <div class="karte">Tapezierarbeiten</div>
+    <div class="karte">Lackieren von Türen & Fenstern</div>
+    <div class="karte">Spachtel- und Ausbesserungsarbeiten</div>
+  </div>
+</section>
+
+<section>
+  <h2>Kontakt</h2>
+  <div class="kontakt">
+    <p><strong>Stefan Thiele – Raum & Fassade</strong></p>
+    <p>Lokenweg 11<br>31840 Hessisch Oldendorf</p>
+    <p>Telefon: <a href="tel:01736135988">0173 6135988</a></p>
+    <p>E-Mail: <a href="mailto:info@raum-fassade-thiele.de">info@raum-fassade-thiele.de</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Stefan Thiele – Raum & Fassade</p>
+</footer>
+
+</body>
+</html>
